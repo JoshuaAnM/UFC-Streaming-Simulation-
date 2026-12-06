@@ -70,7 +70,5 @@ OMNeT++ · NED · INI configuration · Discrete-event simulation · Queueing the
 ## Project team
 
 - Joshua An
-- Stylianos Angelidis
-- Christian Arroyo
 
 Academic project — May 2026.
